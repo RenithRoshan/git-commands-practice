@@ -1,6 +1,6 @@
 'use client';
 
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import { Star, MapPin, Phone, Heart, CheckCircle2 } from "lucide-react";
 import Link from "next/link";
 import { BizCardModel } from "@/types/BizCardModel";

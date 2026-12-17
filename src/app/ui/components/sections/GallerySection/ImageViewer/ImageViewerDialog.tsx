@@ -12,7 +12,7 @@ import {
 } from "@mui/material";
 import * as React from "react";
 import "react-multi-carousel/lib/styles.css";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import ExitIcon from "@/app/ui/components/alert/ExitIcon";
 import TagListItem from "@/app/ui/components/TagListItem";
 import { Transition } from "@/lib/utils/transition";

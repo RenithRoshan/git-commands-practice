@@ -15,7 +15,7 @@ import { RatingClient } from "./RatingClient";
 import { storeUserAction } from "@/lib/utils/utils";
 import DDMMMYYYY from "@/lib/config/date-formatter";
 import { Menu, Star } from "lucide-react";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import Modal from "../GallerySection/ImageViewer/Modal";
 import { BizMediaProps } from "@/types/BizMediaProps";
 import {

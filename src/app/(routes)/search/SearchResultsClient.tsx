@@ -2,7 +2,7 @@
 import CommonSearchControl from "@/app/ui/components/common/CommonSearchControl";
 import ResultsSection from "./components/ResultsSection";
 import { useSearchLogic } from "./controller/useSearchLogic";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import { useEffect } from "react";
 import { breakpoints, useMediaQuery } from "@/lib/hooks/useMediaQuery";
 import { useAuth } from "@/context/AuthContext";

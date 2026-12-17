@@ -4,7 +4,7 @@ import Rating from "@mui/material/Rating";
 import { LeafyGreen, SettingsIcon, Star, Tag } from "lucide-react";
 import { DDMM } from "@/lib/utils/utils";
 import { ServiceSetting } from "../../icons/Icons";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import AppImages from "@/lib/config/AppImages";
 import AppColor from "@/lib/config/AppColors";
 

@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import Modal from "@/app/ui/components/sections/GallerySection/ImageViewer/Modal";
 import ImageTile from "@/app/ui/components/sections/GallerySection/ImageViewer/ImageTile";
 import { BizMediaProps } from "@/types/BizMediaProps";

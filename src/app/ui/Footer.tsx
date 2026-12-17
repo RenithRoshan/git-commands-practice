@@ -201,18 +201,15 @@ export default function Footer({ isShowContent }) {
               <ul className="space-y-3 text-sm">
                 <li className="flex gap-3 items-start">
                   <MapPin
-                    size={16}
+                    size={48}
                     className="text-white mt-1"
                     aria-hidden="true"
                   />
-                  <address className="not-italic">
+                  <address className="not-italic" onClick={()=>{window.open("google.com/maps/place/Anna+Nagar,+Chennai,+Tamil+Nadu/@13.0865692,80.2080336,16z/data=!4m6!3m5!1s0x3a5264078822719b:0xbda01077b89581e2!8m2!3d13.0849557!4d80.2101342!16zL20vMDcwOWx5?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D", )}}>
                     <p className="footer-text">
                       No. 264, D No. F/22, 3rd Floor,
-                    </p>
-                    <p className="footer-text">
                       2nd Main Road, F-Block, Anna Nagar,
-                    </p>
-                    <p className="footer-text">Chennai - 600102, Tamil Nadu.</p>
+                      Chennai - 600102, Tamil Nadu.</p>
                   </address>
                 </li>
                 <li className="flex gap-3">

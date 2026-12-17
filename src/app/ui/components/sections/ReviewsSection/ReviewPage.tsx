@@ -1,6 +1,6 @@
 import { ColorScheme, ReviewProps } from "@/types/BizInfo";
 import React from "react";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import Rating from "@mui/material/Rating";
 import AppColor from "@/lib/config/AppColors";
 import AppImages from "@/lib/config/AppImages";

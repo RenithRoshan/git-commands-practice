@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState, useMemo } from "react";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import {
   Calendar,
   Phone,

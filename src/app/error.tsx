@@ -1,5 +1,5 @@
 'use client';
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import AppImages from "../lib/config/AppImages";
 import Link from "next/link";
 

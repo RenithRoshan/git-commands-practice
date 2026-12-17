@@ -1,5 +1,5 @@
 "use client";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import { MapPin } from "lucide-react";
 import AppImages from "@/lib/config/AppImages";
 import FooterInfo from "../../FooterInfo";

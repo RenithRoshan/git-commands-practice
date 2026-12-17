@@ -23,7 +23,7 @@ export default function ProfileSectionCard({
   return (
     <section
       id={id}
-      className={`section-card-white ${customClass || ""}`}
+      className={`section-card-white  ${customClass || ""}`}
       aria-labelledby={ariaLabelledBy || `${id}-title`}
       {...rest}
     >

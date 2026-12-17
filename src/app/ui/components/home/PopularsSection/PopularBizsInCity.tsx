@@ -2,7 +2,7 @@
 import React, { useCallback, useEffect, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import { MapPin, BadgeCheck, BadgeIndianRupee, LucideIcon } from "lucide-react";
 import { getBizTypeIcon } from "@/enums";
 import { Featured } from "../../BusinessCard/Common/Featured";

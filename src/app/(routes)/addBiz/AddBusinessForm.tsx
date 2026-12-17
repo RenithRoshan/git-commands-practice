@@ -4,6 +4,11 @@ import PhoneNumberInputV2 from "@/app/ui/components/PhoneNumberInputV2";
 import AppColor from "@/lib/config/AppColors";
 import AppString from "@/lib/config/AppString";
 import Link from "next/link";
+import CategoryDropdown from "@/app/ui/components/CategoryDropDown";
+import {
+  ALL_CATEGORIES,
+  getBizTypeNameList,
+} from "@/enums/BusinessType";
 import {
   Mail,
   User,
@@ -34,6 +39,7 @@ import {
 import { BusinessType } from "@/enums/BusinessType";
 import { AppTestUserUtils } from "@/enums/AppTestUser";
 import { LoginMode } from "@/enums/LoginMode";
+import { ChevronDown } from "lucide-react";
 
 type Props = {
   isFullPage: boolean;
@@ -177,7 +183,7 @@ export default function AddBusinessForm({ isFullPage, onClose }: Props) {
         ownerPhone: phoneData.fullPhoneNumber,
         countryCode: phoneData.countryCode,
         loginId: formData.loginId,
-        bizTypeId: BusinessType.BEAUTY_PARLOUR,
+        bizTypeId: Number(bizType.id),
         bizName: formData.bizName,
         landmark: pickedLocation?.landmark ?? "",
         description: message,
@@ -236,6 +242,32 @@ export default function AddBusinessForm({ isFullPage, onClose }: Props) {
       return next;
     });
   };
+
+  const rawBizTypeList = getBizTypeNameList();
+
+const bizTypeList = [
+  {
+    id: "",
+    label: ALL_CATEGORIES,
+  },
+  ...rawBizTypeList,
+];
+
+const [internalCategory, setInternalCategory] = useState(
+  bizTypeList[0].label
+);
+
+const [bizType, setBizType] = useState(bizTypeList[0]);
+
+const handleSelectBizType = (data: any) => {
+  setInternalCategory(data.label);
+  setBizType(data);
+
+
+  console.log("Name:", formData.name);
+  console.log("Business Name:", formData.bizName);
+  console.log("Category Name:", data.label);
+};
 
   return (
     <>
@@ -325,6 +357,27 @@ export default function AddBusinessForm({ isFullPage, onClose }: Props) {
             label="Owner Name"
           />
 
+               <div className="relative">
+  <label htmlFor="category-select" className="sr-only">
+    Select business category
+  </label>
+
+  <CategoryDropdown
+    businessTypes={bizTypeList}
+    category={internalCategory}
+    setBizType={handleSelectBizType}
+    selectedBizType={bizType.id}
+  />
+
+  <div className="absolute right-12 top-1/2 -translate-y-1/2 h-8 w-px bg-gray-300 pointer-events-none" />
+
+  <div className="absolute right-0 mr-4 top-1/2 -translate-y-1/2 pointer-events-none">
+    <ChevronDown
+      className="w-5 h-5 text-gray-500"
+      aria-hidden="true"
+    />
+  </div>
+</div>
           <TextareaField
             name="message"
             value={formData.message}

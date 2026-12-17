@@ -1,6 +1,6 @@
 import AppColor from "@/lib/config/AppColors";
 import { ColorScheme } from "@/types/BizInfo";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 
 type ServiceGroupCardProps = {
   name: string;

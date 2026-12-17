@@ -3,7 +3,7 @@ import React, { useEffect, useState } from "react";
 import { BookMarkButton } from "./BusinessCard/Grid/Header/BookMarkButton";
 import { LucideIcon } from "lucide-react";
 import ShareButtonWithTooltip from "./ShareButtonWithTooltip";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import { UserActionCode } from "@/types/UserAction";
 
 type FooterInfoProps = {

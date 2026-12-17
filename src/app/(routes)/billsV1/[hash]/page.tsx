@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import type { BillDTO } from "@/types/bill";
 import { getBaseUrl } from "@/lib/utils/utils";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import ReviewForm from "@/components/ui/ReviewForm";
 
 import type { Metadata } from "next";

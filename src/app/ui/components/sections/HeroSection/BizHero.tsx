@@ -18,7 +18,7 @@ import { ShareButton, MailIconButton } from "../../BusinessCard/ShareButton";
 import { BookMarkButton } from "../../BusinessCard/Grid/Header/BookMarkButton";
 import { DEFAULT_LOCATION } from "@/lib/constants/default_loc";
 import { CarouselSlide } from "../../CarouselSlide";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import { ImgContainerWithBlurLoader } from "../../ImgContainerWithBlurLoader";
 import AppColor from "@/lib/config/AppColors";
 import { getLuminanceColor, hexToRgb } from "@/lib/utils/helpers";

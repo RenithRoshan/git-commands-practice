@@ -1,0 +1,31 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="640"
+     height="480"
+     viewBox="0 0 640 480">
+
+  <rect width="640" height="480" fill="#f1f5f9"/>
+
+  <g fill="none"
+     stroke="#94a3b8"
+     stroke-width="14"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <rect x="190" y="105"
+          width="260" height="220" rx="18"/>
+
+    <circle cx="270" cy="180" r="25"/>
+
+    <path d="M205 290l78-75 52 48 42-39 58 66"/>
+  </g>
+
+  <text x="320" y="390"
+        text-anchor="middle"
+        font-family="Arial"
+        font-size="25"
+        fill="#64748b">
+    Image unavailable
+  </text>
+
+</svg>

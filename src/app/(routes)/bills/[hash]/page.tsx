@@ -25,7 +25,7 @@ import FloatingReview, {
 } from "@/components/ui/FloatingReview";
 import { computeReviewVmFromBill } from "@/lib/utils/computeReviewVm";
 import ExistingReview from "@/components/ui/ExistingReview";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import AppImages from "@/lib/config/AppImages";
 import {
   canPrintRoundOff,

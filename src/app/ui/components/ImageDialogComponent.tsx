@@ -1,6 +1,6 @@
 import { BizMediaProps } from "@/types/BizMediaProps";
 import React from "react";
-//import Image, { ImageProps } from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 
 interface ModalProps {
   images: BizMediaProps[];
@@ -57,7 +57,7 @@ export default function ImageDialogComponent({
                 }`}</span>
               </div>
 
-              {/* <Image src={selectedImageUrl} alt="Selected Image" width={660} /> */}
+              <Image src={selectedImageUrl} alt="Selected Image" width={660} />
             </div>
           </div>
         </div>

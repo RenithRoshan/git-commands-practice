@@ -1,5 +1,5 @@
 import React from "react";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import { AgentProps, ColorScheme } from "@/types/BizInfo";
 import Card from "@mui/material/Card";
 import AppColor from "@/lib/config/AppColors";

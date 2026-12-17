@@ -2,7 +2,7 @@ import { BizInfo, ColorScheme, ProductProps } from "@/types/BizInfo";
 import React, { useState } from "react";
 import Rating from "@mui/material/Rating";
 import { ShoppingBag, ShoppingBasket, ShoppingCart, Tag } from "lucide-react";
-import Image from "next/image";
+import Image from "@/app/ui/components/FallbackImage";
 import AppImages from "@/lib/config/AppImages";
 import AppColor from "@/lib/config/AppColors";
 import { ShoppingCartCheckout } from "@mui/icons-material";
