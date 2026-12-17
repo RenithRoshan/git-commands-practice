@@ -1,0 +1,9 @@
+
+export default function CircleWIcon({iconColor}:{iconColor: String}) {
+    return (
+        <svg fill="#000000" width="100px" height="100px" viewBox="0 0 256 256" id="Flat" xmlns="http://www.w3.org/2000/svg">
+        <path d="M128,228A100,100,0,1,1,228,128,100.11316,100.11316,0,0,1,128,228Zm0-192a92,92,0,1,0,92,92A92.1042,92.1042,0,0,0,128,36Z"/>
+      </svg>
+    );
+  }
+  

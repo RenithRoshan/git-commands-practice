@@ -1,0 +1,52 @@
+stages:
+  - deploy
+
+deploy_development:
+  stage: deploy
+  script:
+    - export NVM_DIR="/root/.nvm"
+    - source "$NVM_DIR/nvm.sh"
+    - nvm install 24.22.1
+    - nvm use 24.22.1
+    - "sudo systemctl stop qa-qtickbiz"
+    - "export NEXT_PUBLIC_ENV=qa"
+    - "export NODE_ENV=production"
+    - "npm ci --legacy-peer-deps --include=dev"
+    # Copy .env from permanent location
+    - "cp /etc/qtickbiz/.env.production.local .env.production.local"
+    - "npm run build"
+    - "sudo systemctl start qa-qtickbiz"
+  artifacts:
+    paths:
+      - public
+  tags:
+    - ci-qa-qtickbiz
+  environment:
+    name: development
+    url: https://qa.qtick.biz
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+      when: manual
+
+pages:
+  stage: deploy
+  image: node:24.22.1
+  script:
+    - "sudo systemctl stop prod-qtickbiz"
+    - "export NEXT_PUBLIC_ENV=production"
+    - "export NODE_ENV=production"
+    - "npm ci --legacy-peer-deps --include=dev"
+    # Copy .env from permanent location
+    - "cp /etc/qtickbiz/.env.production.local .env.production.local"
+    - "npm run build"
+    - "sudo systemctl start prod-qtickbiz"
+  artifacts:
+    paths:
+      - public
+  tags:
+    - ci-qtickbiz
+  only:
+    - production@qtick/qtick-biz
+  environment:
+    name: production
+    url: https://qtick.biz
